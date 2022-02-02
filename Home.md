@@ -1,0 +1,1 @@
+YourClass es una aplicación multiplataforma diseñada para la clase de Acceso a Datos utilizando PostgreSQL.
